@@ -18,6 +18,16 @@ npm run build
 npm start
 ```
 
+## GitHub Pages
+
+The public desk is a zero-dependency static site compiled from `research/`. Node.js built-in modules are enough:
+
+```bash
+node scripts/build.js
+```
+
+That writes `_site/`, including `_site/.nojekyll`. Open `_site/index.html` through a local static server. Hash routes such as `#/p/structured-techniques` keep the site working under `https://acolyer13.github.io/cia-tradecraft/`.
+
 ## Research
 
 `research/AGENTS.md` is the method. `research/program.md` is `DRAFT` / `BLOCKED`. The scripts in `research/lab/` are unconfigured, exit 2, and are not part of the app. Do not run them and do not add sources to `research/raw/`.
