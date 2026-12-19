@@ -1,0 +1,9 @@
+# Robert S. Erikson
+
+Status: KEEP for the byline of [[erikson-wlezien-markets-polls-2008]].
+
+`raw/` does not hold a source. The page rests on that file, opened 12 December 2026.
+
+Page 190 names Robert S. Erikson first and places him in Political Science, Columbia University, New York, NY 10027. The correspondence address is rse14@columbia.edu. The article prints no biography.
+
+The vote-share and winner-take-all comparisons are on [[erikson-wlezien-markets-polls-2008]]. The article does not name the four techniques in the March 2009 primer.
